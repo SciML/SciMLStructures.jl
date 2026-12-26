@@ -10,8 +10,6 @@ pages = [
     "api.md",
 ]
 
-ENV["GKSwstype"] = "100"
-
 makedocs(
     modules = [SciMLStructures],
     sitename = "SciMLStructures.jl",
